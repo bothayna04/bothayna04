@@ -1,12 +1,14 @@
-<h1 align="center">Hi, I'm Bothayna Akhdar-Idrissi 👋</h1>
-
-<p align="center"><strong>Information &amp; Communication Systems Engineering Student</strong><br/>
-AI &amp; Data · Software Engineering · Cloud &amp; DevOps · Intelligent Automation</p>
+<p align="center">
+  <img src="assets/banner.svg" alt="Bothayna Akhdar-Idrissi — AI &amp; Data, Software Engineering, Cloud &amp; DevOps" width="100%"/>
+</p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/bothayna-akhdar-idrissi-55992328a/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white"></a>
-  <a href="mailto:akhdaridrissibothayna@gmail.com"><img alt="Contact by email" src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&amp;logo=gmail&amp;logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/bothayna-akhdar-idrissi-55992328a/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-DBCAEF?style=for-the-badge&amp;logo=linkedin&amp;logoColor=45375C"></a>
+  <a href="mailto:akhdaridrissibothayna@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-F2CDDE?style=for-the-badge&amp;logo=gmail&amp;logoColor=74465E"></a>
+  <img alt="Available for PFE from January 2027" src="https://img.shields.io/badge/PFE-January%202027-CAE8DB?style=for-the-badge&amp;labelColor=E8F3EE&amp;color=CAE8DB"/>
 </p>
+
+<p align="center"><em>Building intelligent software for real-world challenges.</em></p>
 
 ## About me
 
@@ -104,15 +106,15 @@ Agile Scrum · UML · BPMN · Jira · Trello · Functional testing · Technical 
 
 ## Academic coding labs
 
-- [Spring practice repositories](https://github.com/bothayna04?tab=repositories&q=TP-SPRING)
+- [Spring practice repositories](https://github.com/bothayna04?tab=repositories&q=SPRING)
 - [Hibernate and JPA](https://github.com/bothayna04/TP-Hibernate-JPA) · [Hibernate/JPA practice 2](https://github.com/bothayna04/TP2-Hibernate-JPA)
 - [Android QuizApp](https://github.com/bothayna04/QuizApp) · [MoviesApp1](https://github.com/bothayna04/MoviesApp1) · [MoviesApp2](https://github.com/bothayna04/MoviesApp2)
 
 ## GitHub activity
 
 <p align="center">
-  <img alt="GitHub statistics" height="155" src="https://github-readme-stats.vercel.app/api?username=bothayna04&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true"/>
-  <img alt="Top repository languages" height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bothayna04&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true"/>
+  <img alt="GitHub statistics" height="155" src="https://github-readme-stats.vercel.app/api?username=bothayna04&amp;show_icons=true&amp;bg_color=F7F1FA&amp;title_color=705080&amp;text_color=493C60&amp;icon_color=A66C98&amp;border_color=E7D8EE&amp;ring_color=B58CCC"/>
+  <img alt="Top repository languages" height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bothayna04&amp;layout=compact&amp;bg_color=F7F1FA&amp;title_color=705080&amp;text_color=493C60&amp;icon_color=A66C98&amp;border_color=E7D8EE&amp;ring_color=B58CCC"/>
 </p>
 
 ## Let's connect
