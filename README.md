@@ -46,12 +46,12 @@ I am a final-year engineering student at **ENSA El Jadida, Morocco**, specializi
 
 | Project | What it does | Technologies |
 | :--- | :--- | :--- |
-| **[ERP AI Copilot](https://github.com/bothayna04/ERP-AI-COPILOT)** | Conversational ERP assistant with intelligent routing, structured data access and RAG. | Python, FastAPI, Sage X3, SQL, ChromaDB, Ollama |
-| **OdooOps AI** | Team-built AIOps prototype for Odoo: monitoring, local LLM diagnosis and controlled Ansible remediation. PostgreSQL restoration tested and 15 automated tests passed. | FastAPI, Odoo, PostgreSQL, Docker Compose, Prometheus, Alertmanager, Ansible, Llama 3 |
+| **[ERP AI Copilot](https://github.com/bothayna04/erp_ai_copilot)** | Conversational ERP assistant with intelligent routing, structured data access and RAG. | Python, FastAPI, Sage X3, SQL, ChromaDB, Ollama |
+| **[OdooOps AI](https://github.com/bothayna04/OdooOps-AI)** | Team-built AIOps prototype for Odoo: monitoring, local LLM diagnosis and controlled Ansible remediation. Isolated PostgreSQL restoration reported in the project documentation; 15 automated test cases included. | FastAPI, Odoo, PostgreSQL, Docker Compose, Prometheus, Alertmanager, Ansible, Llama 3 |
 | **TalentAI — DevOps** | DevOps setup for a microservices recruitment platform: collaborative Git workflow, Linux environment, successful build of nine Maven modules and Docker Compose preparation. | Java, Spring Boot, React, Kafka, PostgreSQL, Maven, Docker |
-| **ClinicFlow** | Team-built healthcare automation solution with 10 workflows and 12 business rules, covering appointments, reminders, invoicing and follow-up. | n8n, Supabase, PostgreSQL, Docker, Twilio, REST APIs, BPMN |
+| **[ClinicFlow](https://github.com/bothayna04/ClinicFlow)** | Team-built healthcare automation solution with 10 workflows and 12 business rules, covering appointments, reminders, invoicing and follow-up. | n8n, Supabase, PostgreSQL, Docker, Twilio, REST APIs, BPMN |
 | **[SmartApp](https://github.com/bothayna04/SmartAPP)** | Academic Android object recognition project: image dataset, Teachable Machine classifier and camera-based identification. | Java, Android Studio, Google Teachable Machine |
-| **Travel Expense Management** | Web application for reimbursement requests, hierarchical approval, role-based interfaces, supporting documents and dashboards. | PHP, MySQL, PDO, Bootstrap, JavaScript |
+| **[MoveExpense — Travel Expense Management](https://github.com/bothayna04/MoveExpense)** | Web application for reimbursement requests, hierarchical approval, role-based interfaces, supporting documents and dashboards. | PHP, MySQL, PDO, Bootstrap, JavaScript |
 
 > OdooOps AI, TalentAI, ClinicFlow and SmartApp are academic team projects. TalentAI's full container deployment and CI/CD roadmap were not yet validated in the documented version. The public SmartApp repository currently contains only the initial Android scaffold; the recognition implementation is not included there.
 
@@ -99,6 +99,10 @@ Agile Scrum · UML · BPMN · Jira · Trello · Functional testing · Technical 
 - [Implement Cloud Security Fundamentals on Google Cloud — Intermediate Skill Badge](https://www.credly.com/badges/3b285c5d-c32c-4563-9364-99d5bd70a012) · November 2026
 - Hands-on labs: secure networking, IAM, service accounts, VPC peering, KMS, Identity-Aware Proxy and Data Loss Prevention.
 
+**MLIAEdu — Professional certification**
+- Développement JakartaEE : Spring · December 13, 2026 · 100% course completion · 85% assessment score.
+- Hibernate & JPA — training in progress.
+
 **Additional training**
 - Cisco Networking Academy — Networking Basics
 - Sololearn — Introduction to Python and C
@@ -106,8 +110,12 @@ Agile Scrum · UML · BPMN · Jira · Trello · Functional testing · Technical 
 
 ## Academic coding labs
 
-- [Spring practice repositories](https://github.com/bothayna04?tab=repositories&q=SPRING)
-- [Hibernate and JPA](https://github.com/bothayna04/TP-Hibernate-JPA) · [Hibernate/JPA practice 2](https://github.com/bothayna04/TP2-Hibernate-JPA)
+| Course | Collection | Status |
+| :--- | :--- | :--- |
+| Développement JakartaEE : Spring | [JakartaEE-Spring-Labs](https://github.com/bothayna04/JakartaEE-Spring-Labs) · 17 source labs (TP00–TP16) | Certified · 85% score |
+| Hibernate & JPA | [Hibernate-JPA-Labs](https://github.com/bothayna04/Hibernate-JPA-Labs) · 2 source labs | In progress |
+
+Other academic labs:
 - [Android QuizApp](https://github.com/bothayna04/QuizApp) · [MoviesApp1](https://github.com/bothayna04/MoviesApp1) · [MoviesApp2](https://github.com/bothayna04/MoviesApp2)
 
 ## GitHub activity
