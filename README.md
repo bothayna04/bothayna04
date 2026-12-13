@@ -3,9 +3,9 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/bothayna-akhdar-idrissi-55992328a/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-DBCAEF?style=for-the-badge&amp;logo=linkedin&amp;logoColor=45375C"></a>
-  <a href="mailto:akhdaridrissibothayna@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-F2CDDE?style=for-the-badge&amp;logo=gmail&amp;logoColor=74465E"></a>
-  <img alt="Available for PFE from January 2027" src="https://img.shields.io/badge/PFE-January%202027-CAE8DB?style=for-the-badge&amp;labelColor=E8F3EE&amp;color=CAE8DB"/>
+  <a href="https://www.linkedin.com/in/bothayna-akhdar-idrissi-55992328a/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-745A8F?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white"></a>
+  <a href="mailto:akhdaridrissibothayna@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-925B78?style=for-the-badge&amp;logo=gmail&amp;logoColor=white"></a>
+  <img alt="Available for PFE from January 2027" src="https://img.shields.io/badge/PFE-January%202027-4E766B?style=for-the-badge&amp;labelColor=4C625E"/>
 </p>
 
 <p align="center"><em>Building intelligent software for real-world challenges.</em></p>
